@@ -1,0 +1,5 @@
+{
+  "name": "Sokoban Architect",
+  "description": "A professional-grade Sokoban level designer featuring interactive grid editing, element selection, and AI-powered level generation using Gemini.",
+  "requestFramePermissions": []
+}
