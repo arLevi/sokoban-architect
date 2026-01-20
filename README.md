@@ -1,4 +1,5 @@
 # Sokoban Architect Studio !
+![Screenshot of the design tool](images/designarea.png)
 
 ## Run Locally
 **Prerequisites:**  Node.js
